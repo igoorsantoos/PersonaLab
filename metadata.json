@@ -1,0 +1,6 @@
+{
+  "name": "PersonaLab",
+  "description": "SaaS de recomendação de suplementos personalizados com base no perfil físico e objetivos, com design dark premium, cálculos de IMC/TMB/TDEE e integração com inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
