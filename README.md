@@ -1,20 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# PersonaLab
 
-# Run and deploy your AI Studio app
+Sistema de recomendação de suplementos baseado em IMC e objetivos.
 
-This contains everything you need to run your app locally.
+## Tecnologias
 
-View your app in AI Studio: https://ai.studio/apps/a5f2f434-e8c5-4b62-ad14-8e147b87ef77
+- React
+- TypeScript
+- Vite
+- Node.js
 
-## Run Locally
+## Como executar
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
